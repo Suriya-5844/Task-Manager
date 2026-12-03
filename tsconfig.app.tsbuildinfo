@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/authpage.tsx","./src/components/taskdialog.tsx","./src/context/authcontext.tsx","./src/context/themecontext.tsx","./src/hooks/usetasks.ts","./src/lib/date.ts","./src/lib/supabase.ts","./src/services/api.ts","./src/types/index.ts"],"version":"5.7.3"}
